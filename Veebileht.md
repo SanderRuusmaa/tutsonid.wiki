@@ -1,0 +1,7 @@
+Tere tulemast Tutsonite veebilehe wikisse!
+
+Veebileht koosneb pealehest ning kolmest alalehest. Leht tutvustab lugejatele Tutsoneid, kes on sõbrad, endised klassivennad ning ärivaalad. Tutsonite tiimi nime alt on osaletud mõnel arvuti LAN-il, püsti pandud õpilasfirma ning nauditud koos arvutimängude pelamist. Tutsonite grupp asutati 8. klassis,  7. jaanuaril 2015. Grupp on veel aktiivne.
+
+Tutsonite veebilehte koodisid Sander Ruusmaa, Uku Roio ning Georg Demidov. Pealehe ning TUTS-design'i lehe kallal nokitses Sander, CS:GO veebilehe kallal Uku ja LoL'i lehe kallal Georg. Peamine probleem veebilehe disainimisel oli ühilduvus rüperaalide ja lauaarvutite vahel. Veebilehe erinevad elemendid otsustasid rüperaali monitori peal viperusi teha - mõnikord puges element peitu, taustapildid ei osanud olla kõigil monitoritel samamoodi, pildid kadusid, font oli liiga suur jne jne jne. Oli hetki, kus kannatus oli katkemas, veri oli keema aetud ning keha raevu täis, kuid siis võtsime mõned hetked hingamiseks ning jätkasime tööga ning leidsime probleemidele lahendused.
+
+Me kõik õppisime esimest korda veebilehte looma. Alles kuu aega tagasi nägime me HTML ja CSS koodi esimest korda, kuid nüüd suutsime midagi enda kuldsete kätega ka luua. Õppisime otsima erinevatele HTML ja CSS probleemidele lahendusi. Lahe asi meie veebilehe juures oli see, et saime enda tiimi/brändi ajalugu arhiveerida. Armas projekt.
